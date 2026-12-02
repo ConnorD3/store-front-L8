@@ -7,7 +7,7 @@ on:
 
 env:
   # For example, a student's Docker Hub username plus store-front:lab8
-  LAB8_IMAGE: ${{ secrets.DOCKER_USERNAME }}/${{ vars.DOCKER_IMAGE_NAME }}
+  LAB8_IMAGE: ${{ secrets.DOCKER_USERNAME }}/${{ vars.DOCKER_IMAGE_NAME }}:1.0
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
